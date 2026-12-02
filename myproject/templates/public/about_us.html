@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% block content %}
+
+{% load static %}
+
+<style>
+    body {
+        background-image: url("{% static 'login_register.png' %}");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        min-height: 100vh;
+    }
+</style>
+
+
+
+<div class="row align-items-center g-5 py-3">
+    <div class="col-lg-6">
+        <span class="badge bg-dark mb-2 px-3 py-2">OUR STORY</span>
+        <h1 class="fw-bold mb-3 text-white">Redefining Everyday Fashion at ClothStore</h1>
+        <p class="text-white lead ">
+            ClothStore was founded with a simple mission: to make high-quality, trendy, and comfortable clothing accessible to everyone at honest prices.
+        </p>
+        <p class="text-white  ">
+            From everyday oversized cotton t-shirts and crisp formal wear to festive ethnic collections for the whole family, every piece in our catalog is carefully inspected for fabric durability and fit.
+        </p>
+        <div class="row mt-4 text-center">
+            <div class="col-4">
+                <h3 class="fw-bold mb-0 text-white">50+</h3>
+                <small class="text-white">Curated Styles</small>
+            </div>
+            <div class="col-4">
+                <h3 class="fw-bold mb-0 text-white">100%</h3>
+                <small class="text-white">Quality Checked</small>
+            </div>
+            <div class="col-4">
+                <h3 class="fw-bold mb-0 text-white">24/7</h3>
+                <small class="text-white">Customer Care</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card border-0 shadow-sm p-5 bg-dark text-white rounded-4">
+            <h3 class="fw-bold mb-3">Our Promise</h3>
+            <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                <li>✔ Direct-to-customer pricing with zero middleman markups</li>
+                <li>✔ Accurate size charts & live inventory tracking</li>
+                <li>✔ Fast order processing and transparent delivery updates</li>
+            </ul>
+            <div>
+                <a href="{% url 'login' %}" class="btn btn-light fw-semibold px-4">Login to Explore Store</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

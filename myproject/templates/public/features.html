@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block content %}
+
+{% load static %}
+
+<style>
+    body {
+        background-image: url("{% static 'login_register.png' %}");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        min-height: 100vh;
+    }
+</style>
+
+
+
+<div class="text-center mb-5">
+    <h1 class="fw-bold text-white">Why Shop With ClothStore?</h1>
+    <p class=" text-white">Experience seamless online fashion shopping with our core features.</p>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-3">
+            <div class="fs-1 mb-3">🚚</div>
+            <h5 class="fw-bold">Fast & Reliable Delivery</h5>
+            <p class="text-muted small mb-0">Quick doorstep shipping across all major cities with real-time order tracking.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-3">
+            <div class="fs-1 mb-3">✨</div>
+            <h5 class="fw-bold">Premium Fabric Quality</h5>
+            <p class="text-muted small mb-0">100% pure combed cotton, authentic silk, and curated seasonal wear for Men, Women & Kids.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-3">
+            <div class="fs-1 mb-3">🔄</div>
+            <h5 class="fw-bold">Easy Size Selection & Returns</h5>
+            <p class="text-muted small mb-0">Live stock visibility across S, M, L, XL sizes with hassle-free 7-day exchanges.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-3">
+            <div class="fs-1 mb-3">💳</div>
+            <h5 class="fw-bold">Secure Checkout</h5>
+            <p class="text-muted small mb-0">Support for Cash on Delivery (COD) and encrypted digital payments with single-item checkout.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-3">
+            <div class="fs-1 mb-3">🏷️</div>
+            <h5 class="fw-bold">Exclusive Discounts</h5>
+            <p class="text-muted small mb-0">Seasonal offers, special coupon codes, and direct discounts on trending collections.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-3">
+            <div class="fs-1 mb-3">🛡️</div>
+            <h5 class="fw-bold">24/7 Customer Support</h5>
+            <p class="text-muted small mb-0">Dedicated support team ready to assist with sizing, orders, and styling queries.</p>
+        </div>
+    </div>
+</div>
+
+<div class="text-center mt-5">
+    <a href="{% url 'register' %}" class="btn btn-dark btn-lg px-4">Create Account to Start Shopping</a>
+</div>
+{% endblock %}
